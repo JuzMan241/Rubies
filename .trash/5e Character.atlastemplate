@@ -1,0 +1,449 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "5e-character-d8flug",
+  "diceSetId": "builtin:d20",
+  "derivedFrom": {
+    "templateId": "builtin:5e-2014-monster",
+    "revision": 7
+  },
+  "source": {
+    "system": "5E (2014 rules)",
+    "label": "SRD 5.1 · CC BY 4.0",
+    "licences": [
+      "CC-BY-4.0"
+    ],
+    "attribution": "This work includes material taken from the System Reference Document 5.1 (\"SRD 5.1\") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "sourceUrl": "https://dnd.wizards.com/resources/systems-reference-document",
+    "modification": "Atlas VTT arranged the stat block structure as an editable template."
+  },
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "size",
+      "label": "Size",
+      "type": "choice",
+      "meaning": "size",
+      "options": [
+        "Tiny",
+        "Small",
+        "Medium",
+        "Large",
+        "Huge",
+        "Gargantuan"
+      ],
+      "open": true
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "text",
+      "meaning": "creature-type"
+    },
+    {
+      "key": "subtype",
+      "label": "Subtype",
+      "type": "text"
+    },
+    {
+      "key": "alignment",
+      "label": "Alignment",
+      "type": "text"
+    },
+    {
+      "key": "ac",
+      "label": "Armor Class",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "hp",
+      "label": "Hit Points",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "hit_dice",
+      "label": "Hit Dice",
+      "type": "dice"
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "type": "text",
+      "meaning": "speed"
+    },
+    {
+      "key": "stats",
+      "label": "Abilities",
+      "type": "scores",
+      "slots": [
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ],
+      "slotKeys": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "align": [
+        "center",
+        "center",
+        "center",
+        "center",
+        "center",
+        "center"
+      ],
+      "addRows": false,
+      "addColumns": false
+    },
+    {
+      "key": "saves",
+      "label": "Saving Throws",
+      "type": "pairs"
+    },
+    {
+      "key": "skillsaves",
+      "label": "Skills",
+      "type": "pairs"
+    },
+    {
+      "key": "damage_vulnerabilities",
+      "label": "Damage Vulnerabilities",
+      "type": "text"
+    },
+    {
+      "key": "damage_resistances",
+      "label": "Damage Resistances",
+      "type": "text"
+    },
+    {
+      "key": "damage_immunities",
+      "label": "Damage Immunities",
+      "type": "text"
+    },
+    {
+      "key": "condition_immunities",
+      "label": "Condition Immunities",
+      "type": "text"
+    },
+    {
+      "key": "senses",
+      "label": "Senses",
+      "type": "text",
+      "meaning": "senses"
+    },
+    {
+      "key": "languages",
+      "label": "Languages",
+      "type": "text"
+    },
+    {
+      "key": "cr",
+      "label": "Level",
+      "type": "number",
+      "meaning": "rating",
+      "tracks": {
+        "counts": "down"
+      }
+    },
+    {
+      "key": "traits",
+      "label": "Traits",
+      "type": "entries"
+    },
+    {
+      "key": "actions",
+      "label": "Actions",
+      "type": "entries"
+    },
+    {
+      "key": "bonus_actions",
+      "label": "Bonus Actions",
+      "type": "entries"
+    },
+    {
+      "key": "reactions",
+      "label": "Reactions",
+      "type": "entries"
+    },
+    {
+      "key": "legendary_description",
+      "label": "Legendary Actions intro",
+      "type": "markdown"
+    },
+    {
+      "key": "legendary_actions",
+      "label": "Legendary Actions",
+      "type": "entries"
+    },
+    {
+      "key": "spells",
+      "label": "Spells",
+      "type": "spells"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown",
+      "meaning": "description"
+    },
+    {
+      "key": "armor_type",
+      "label": "Armor Type",
+      "type": "text"
+    },
+    {
+      "key": "field_1st_level_spells",
+      "label": "1st Level Spells",
+      "type": "counters"
+    },
+    {
+      "key": "spellcasting",
+      "label": "Spellcasting",
+      "type": "counters"
+    },
+    {
+      "key": "proficiency_bonus",
+      "label": "Proficiency Bonus",
+      "type": "number"
+    }
+  ],
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "e4line00",
+        "type": "line",
+        "fields": [
+          "size",
+          "subtype",
+          "alignment"
+        ],
+        "pattern": "{size}[ ({subtype})][, {alignment}]"
+      },
+      {
+        "id": "e4divid0",
+        "type": "divider"
+      },
+      {
+        "id": "kvukrov2",
+        "type": "row",
+        "blocks": [
+          {
+            "id": "e4ac0000",
+            "type": "stat",
+            "field": "ac",
+            "look": "run-in"
+          },
+          {
+            "id": "48e532hv",
+            "type": "stat",
+            "field": "armor_type",
+            "look": "run-in"
+          }
+        ]
+      },
+      {
+        "id": "e4speed0",
+        "type": "stat",
+        "field": "speed",
+        "look": "run-in"
+      },
+      {
+        "id": "e4divid1",
+        "type": "divider"
+      },
+      {
+        "id": "e4stats0",
+        "type": "scores",
+        "field": "stats",
+        "orientation": "row",
+        "columns": [
+          {
+            "label": "Mod",
+            "formula": "floor((value - 10) / 2)",
+            "display": "signed"
+          }
+        ]
+      },
+      {
+        "id": "e4divid2",
+        "type": "divider"
+      },
+      {
+        "id": "e4saves0",
+        "type": "pairs",
+        "field": "saves",
+        "label": "Saving Throws",
+        "display": "signed"
+      },
+      {
+        "id": "e4skill0",
+        "type": "pairs",
+        "field": "skillsaves",
+        "label": "Skills",
+        "display": "signed"
+      },
+      {
+        "id": "e4vuln00",
+        "type": "stat",
+        "field": "damage_vulnerabilities",
+        "look": "run-in"
+      },
+      {
+        "id": "e4resi00",
+        "type": "stat",
+        "field": "damage_resistances",
+        "look": "run-in"
+      },
+      {
+        "id": "e4immu00",
+        "type": "stat",
+        "field": "damage_immunities",
+        "look": "run-in"
+      },
+      {
+        "id": "e4cond00",
+        "type": "stat",
+        "field": "condition_immunities",
+        "look": "run-in"
+      },
+      {
+        "id": "e4sense0",
+        "type": "stat",
+        "field": "senses",
+        "look": "run-in"
+      },
+      {
+        "id": "e4lang00",
+        "type": "stat",
+        "field": "languages",
+        "look": "run-in",
+        "whenEmpty": "fallback",
+        "fallback": "—"
+      },
+      {
+        "id": "4862wdbe",
+        "type": "stat",
+        "field": "proficiency_bonus",
+        "look": "run-in",
+        "display": "signed"
+      },
+      {
+        "id": "e4divid3",
+        "type": "divider"
+      },
+      {
+        "id": "e4trait0",
+        "type": "entries",
+        "field": "traits",
+        "heading": "Features"
+      },
+      {
+        "id": "5zoxvi9z",
+        "type": "counters",
+        "field": "spellcasting"
+      },
+      {
+        "id": "hgahktgu",
+        "type": "divider"
+      },
+      {
+        "id": "e4actio0",
+        "type": "entries",
+        "field": "actions",
+        "heading": "Actions",
+        "addLabel": "Add action"
+      },
+      {
+        "id": "e4bonus0",
+        "type": "entries",
+        "field": "bonus_actions",
+        "heading": "Bonus Actions"
+      },
+      {
+        "id": "e4react0",
+        "type": "entries",
+        "field": "reactions",
+        "heading": "Reactions"
+      },
+      {
+        "id": "e4legen0",
+        "type": "entries",
+        "field": "legendary_actions",
+        "heading": "Legendary Actions",
+        "introField": "legendary_description"
+      }
+    ]
+  },
+  "lookups": {
+    "xp": {
+      "0": "10",
+      "1": "200",
+      "2": "450",
+      "3": "700",
+      "4": "1,100",
+      "5": "1,800",
+      "6": "2,300",
+      "7": "2,900",
+      "8": "3,900",
+      "9": "5,000",
+      "10": "5,900",
+      "11": "7,200",
+      "12": "8,400",
+      "13": "10,000",
+      "14": "11,500",
+      "15": "13,000",
+      "16": "15,000",
+      "17": "18,000",
+      "18": "20,000",
+      "19": "22,000",
+      "20": "25,000",
+      "21": "33,000",
+      "22": "41,000",
+      "23": "50,000",
+      "24": "62,000",
+      "25": "75,000",
+      "26": "90,000",
+      "27": "105,000",
+      "28": "120,000",
+      "29": "135,000",
+      "30": "155,000",
+      "1/8": "25",
+      "1/4": "50",
+      "1/2": "100"
+    }
+  },
+  "sample": {
+    "name": "Creature name",
+    "ac": 13,
+    "hp": 22,
+    "stats": [
+      14,
+      12,
+      13,
+      10,
+      11,
+      8
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": false,
+    "name": "Rhasha",
+    "imagePath": "atlas-vtt/assets/Rhasha_Token_1797715532896_8q9vug.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Rhasha_Token_1797715532896_8q9vug-4a70a440.webp",
+    "id": "token-1797715532898-p3yqvv",
+    "createdAt": 1797715532898,
+    "modifiedAt": 1797722854391,
+    "playerCharacter": true,
+    "statblockPath": "Characters/Rhasha/Rhasha.md"
+  }
+}

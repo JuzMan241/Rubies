@@ -1,0 +1,28 @@
+{
+  "diceColour": "accent",
+  "diceFont": "medieval",
+  "fogEdge": {
+    "style": "crackle"
+  },
+  "onboarding": {
+    "completed": {
+      "welcome": true,
+      "dashboard": true,
+      "assets": true,
+      "tokenStatblocks": true,
+      "map": true,
+      "online": true,
+      "palette": true
+    },
+    "tokenImported": true
+  },
+  "dungeonGenerator": {
+    "theme": "cavern",
+    "fiveRoom": false,
+    "bossRoom": true,
+    "tags": [
+      "medium"
+    ],
+    "style": "parchment"
+  }
+}

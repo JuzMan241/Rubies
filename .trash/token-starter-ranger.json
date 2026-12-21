@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Ranger",
+    "imagePath": "atlas-vtt/assets/Ranger_1797714202470_rkf8qb.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-ranger",
+    "createdAt": 1797714202470,
+    "modifiedAt": 1797714202470,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ranger_1797714202470_rkf8qb-d9f0861e.webp"
+  }
+}

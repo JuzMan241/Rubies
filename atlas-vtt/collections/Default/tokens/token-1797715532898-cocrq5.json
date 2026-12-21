@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Carrue Fenfaren",
+    "imagePath": "atlas-vtt/assets/Carrue_Fenfaren_1797715532890_duetsr.webp",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Carrue_Fenfaren_1797715532890_duetsr-f0c4da49.webp",
+    "id": "token-1797715532898-cocrq5",
+    "createdAt": 1797715532898,
+    "modifiedAt": 1797720979908,
+    "playerCharacter": true
+  }
+}

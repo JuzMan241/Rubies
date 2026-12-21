@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": false,
+    "name": "Daniel",
+    "imagePath": "atlas-vtt/assets/Daniel_Token_1797715532887_cnh1qm.png",
+    "size": 0.875,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Daniel_Token_1797715532887_cnh1qm-d2b747f8.webp",
+    "id": "token-1797715532898-4novm3",
+    "createdAt": 1797715532898,
+    "modifiedAt": 1797722857924,
+    "playerCharacter": true
+  }
+}

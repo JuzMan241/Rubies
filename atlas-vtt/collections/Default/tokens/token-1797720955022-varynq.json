@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Bai Jielun",
+    "imagePath": "atlas-vtt/assets/2d62918c5579f1cfd28a2287030c4985_1797720955019_k187hs.webp",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/2d62918c5579f1cfd28a2287030c4985_1797720955019_k187hs-e86bf4b7.webp",
+    "id": "token-1797720955022-varynq",
+    "createdAt": 1797720955022,
+    "modifiedAt": 1797721131864,
+    "statblockPath": "Characters/Bai Jielun/Bai Jielun.md",
+    "playerCharacter": true
+  }
+}

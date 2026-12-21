@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Knight",
+    "imagePath": "atlas-vtt/assets/Knight_1797714202479_8ypmi6.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-knight",
+    "createdAt": 1797714202479,
+    "modifiedAt": 1797714202479,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Knight_1797714202479_8ypmi6-12c57f92.webp"
+  }
+}
